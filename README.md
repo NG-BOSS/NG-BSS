@@ -1,6 +1,6 @@
 # NG-BOSS: BSS
 
-> The commercial plane of the NextGen BSS&OSS organisation.
+> The commercial plane of the NextGen BSS&OSS organizing framework.
 
 Product, customer and billing capabilities for telecom operators, aligned to TM Forum Open APIs.
 
