@@ -9,65 +9,65 @@ together this file governs.
 
 ## Capability scope
 
-| Capability | TM Forum Open API |
-|---|---|
-| Product catalog and offering qualification | `TMF620` — Product Catalog |
-| Product configuration and offering qualification | `TMF679` — Product Offering Qualification |
-| Product configuration | `TMF760` — Product Configuration |
-| Product ordering | `TMF622` — Product Ordering |
-| Shopping cart | `TMF663` — Shopping_Cart |
-| Quote | `TMF648` — Quote |
-| Sales | `TMF699` — Sales |
-| Customer management | `TMF629` — Customer |
-| Customer 360 | `TMF717` — Customer360 |
-| Customer billing | `TMF678` — Customer_Bill |
-| Partner billing | `TMF741` — Partner_Bill |
-| Account management | `TMF666` — Account |
-| Party and party role | `TMF632` — Party |
-| Party role | `TMF669` — Party_Role |
-| Party interaction | `TMF683` — Party_Interaction |
-| User role and permission | `TMF672` — User_Role_Permission |
-| Agreement management | `TMF651` — Agreement |
-| Onboarding | `TMF650` — Onboarding |
-| Appointment | `TMF646` — Appointment |
-| Geographic address | `TMF673` — Geographic_Address |
-| Payment method | `TMF670` — Payment_Method |
-| Promotion | `TMF671` — Promotion |
-| Loyalty | `TMF658` — Loyalty |
-| Prepay balance | `TMF654` — PrepayBalance |
-| Product usage | `TMF635` — Product_Usage |
-| Usage consumption | `TMF677` — Usage_Consumption |
-| Product usage catalog | `TMF767` — Product_Usage_Catalog |
-| CDR transactions | `TMF735` — CDR_Transactions |
-| Dunning | `TMF728` — Dunning |
-| Fraud management | `TMF770` — Fraud_Management |
-| Cost management | `TMF764` — Cost_Management |
-| Revenue sharing algorithms | `TMF736` — Revenue_Sharing_Algorithms |
-| Revenue sharing reports | `TMF737` — Revenue_Sharing_Reports |
-| Revenue sharing models | `TMF738` — Revenue_Sharing_Models |
-| Service quality management | `TMF657` — Service_Quality_Management |
-| Wholesale carrier ethernet product ordering | `TMF935` — Wholesale_Carrier_Ethernet |
-| Private optimized binding | `TMF759` — Private_Optimized_Binding |
+| Capability |
+|---|
+| Product catalog and offering qualification |
+| Product configuration and offering qualification |
+| Product configuration |
+| Product ordering |
+| Shopping cart |
+| Quote |
+| Sales |
+| Customer management |
+| Customer 360 |
+| Customer billing |
+| Partner billing |
+| Account management |
+| Party and party role |
+| Party role |
+| Party interaction |
+| User role and permission |
+| Agreement management |
+| Onboarding |
+| Appointment |
+| Geographic address |
+| Payment method |
+| Promotion |
+| Loyalty |
+| Prepay balance |
+| Product usage |
+| Usage consumption |
+| Product usage catalog |
+| CDR transactions |
+| Dunning |
+| Fraud management |
+| Cost management |
+| Revenue sharing algorithms |
+| Revenue sharing reports |
+| Revenue sharing models |
+| Service quality management |
+| Wholesale carrier ethernet product ordering |
+| Private optimized binding |
 
 ## Cross-cutting capabilities
 
 Declared once for the organisation, shared by both planes. Listed here for
 reference; the organisation's governance record is where these are owned.
 
-| Cross-cutting capability | TM Forum Open API |
-|---|---|
-| Event and notification bus | `TMF688` — Event |
-| Privacy | `TMF644` — Privacy |
-| Policy management | `TMF723` — Policy_Management |
-| Risk management | `TMF696` — Risk_Management |
-| Digital identity | `TMF720` — Digital_Identity |
-| Federated ID | `TMF691` — Federated_ID |
-| Document | `TMF667` — Document |
-| Communication | `TMF681` — Communication |
-| AI management | `TMF915` — AI_Management |
-| Intent | `TMF921` — Intent |
-| Partner management | `TMF668` — Partnership |
-| Entity catalog | `TMF662` — Entity_Catalog |
+| Cross-cutting capability |
+|---|
+| Event and notification bus |
+| Privacy |
+| Policy management |
+| Risk management |
+| Digital identity |
+| Federated ID |
+| Document |
+| Communication |
+| AI management |
+| Intent |
+| Partner management |
+| Entity catalog |
 
 ## Boundary with the oss plane
 
@@ -78,18 +78,13 @@ BSS owns the *commercial* transaction: what is sold, to whom, at what price, and
 
 ## Traceability
 
-Each capability above maps to exactly one TM Forum Open API identifier. The
-identifier set was transcribed from
-[`tmforum-rand/OAS_Open_API_And_Data_Model`](https://github.com/tmforum-rand/OAS_Open_API_And_Data_Model)
-on 2026-11-21.
+Each capability above is traced to the requirements of this organisation's own
+specification, [`NG-BOSS/specification`](https://github.com/NG-BOSS/specification).
+No external legacy API identifier set is referenced or transcribed.
 
-Where a capability has no corresponding Open API identifier, it is a gap in
-this scope rather than an omission from it, and should be raised as an issue
-rather than implemented against an invented identifier.
-
-### Known upstream anomalies
-
-- `TMF935` (Wholesale Carrier Ethernet Product Ordering Management) is published upstream in **two** directories — `TMF935_Wholesale_Carrier_Ethernet_v5.0` and `TMF935_Wholesale_Carrier_Ethernet_Proper_v5.0` — both declaring `tmfId: TMF935`. The `Proper` variant carries an additional `TMF935_Dcs_Wholesale_Carrier_Ethernet_Proper.rules.yaml` alongside the non-`Proper` file. This repository scopes the capability once, under the non-`Proper` directory name. The duplicate is an upstream packaging question for the TM Forum community tooling org, not something this organisation resolves unilaterally.
+Where a capability has no corresponding definition in the specification, it is
+a gap in this scope rather than an omission from it, and should be raised as
+an issue rather than implemented against an invented identifier.
 
 ## Change control
 

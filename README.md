@@ -2,81 +2,81 @@
 
 > The commercial plane of the NextGen BSS&OSS organizing framework.
 
-Product, customer and billing capabilities for telecom operators, aligned to TM Forum Open APIs.
+Product, customer and billing capabilities for telecom operators, defined by this organisation's own next-generation specification.
 
 This repository is one of the two capability planes of the
 **[NextGen BSS&OSS](https://github.com/NG-BOSS)** organisation. Its sibling is
 [`NG-BOSS/oss`](https://github.com/NG-BOSS/oss).
 
 | | |
-|---|---|
+|---|
 | Plane | **BSS** — Business Support Systems |
 | Sibling plane | [`NG-BOSS/oss`](https://github.com/NG-BOSS/oss) |
-| Standards target | TM Forum Open APIs (RESTful Open API family) |
+| Standards target | This organisation's own specification — [`NG-BOSS/specification`](https://github.com/NG-BOSS/specification) |
 | Licence | Apache License 2.0 — see [LICENSE](LICENSE) |
 | Status | Scaffold. No implementation content yet. |
 
 ## Scope
 
-| Capability | TM Forum Open API |
-|---|---|
-| Product catalog and offering qualification | `TMF620` — Product Catalog |
-| Product configuration and offering qualification | `TMF679` — Product Offering Qualification |
-| Product configuration | `TMF760` — Product Configuration |
-| Product ordering | `TMF622` — Product Ordering |
-| Shopping cart | `TMF663` — Shopping_Cart |
-| Quote | `TMF648` — Quote |
-| Sales | `TMF699` — Sales |
-| Customer management | `TMF629` — Customer |
-| Customer 360 | `TMF717` — Customer360 |
-| Customer billing | `TMF678` — Customer_Bill |
-| Partner billing | `TMF741` — Partner_Bill |
-| Account management | `TMF666` — Account |
-| Party and party role | `TMF632` — Party |
-| Party role | `TMF669` — Party_Role |
-| Party interaction | `TMF683` — Party_Interaction |
-| User role and permission | `TMF672` — User_Role_Permission |
-| Agreement management | `TMF651` — Agreement |
-| Onboarding | `TMF650` — Onboarding |
-| Appointment | `TMF646` — Appointment |
-| Geographic address | `TMF673` — Geographic_Address |
-| Payment method | `TMF670` — Payment_Method |
-| Promotion | `TMF671` — Promotion |
-| Loyalty | `TMF658` — Loyalty |
-| Prepay balance | `TMF654` — PrepayBalance |
-| Product usage | `TMF635` — Product_Usage |
-| Usage consumption | `TMF677` — Usage_Consumption |
-| Product usage catalog | `TMF767` — Product_Usage_Catalog |
-| CDR transactions | `TMF735` — CDR_Transactions |
-| Dunning | `TMF728` — Dunning |
-| Fraud management | `TMF770` — Fraud_Management |
-| Cost management | `TMF764` — Cost_Management |
-| Revenue sharing algorithms | `TMF736` — Revenue_Sharing_Algorithms |
-| Revenue sharing reports | `TMF737` — Revenue_Sharing_Reports |
-| Revenue sharing models | `TMF738` — Revenue_Sharing_Models |
-| Service quality management | `TMF657` — Service_Quality_Management |
-| Wholesale carrier ethernet product ordering | `TMF935` — Wholesale_Carrier_Ethernet |
-| Private optimized binding | `TMF759` — Private_Optimized_Binding |
+| Capability |
+|---|
+| Product catalog and offering qualification |
+| Product configuration and offering qualification |
+| Product configuration |
+| Product ordering |
+| Shopping cart |
+| Quote |
+| Sales |
+| Customer management |
+| Customer 360 |
+| Customer billing |
+| Partner billing |
+| Account management |
+| Party and party role |
+| Party role |
+| Party interaction |
+| User role and permission |
+| Agreement management |
+| Onboarding |
+| Appointment |
+| Geographic address |
+| Payment method |
+| Promotion |
+| Loyalty |
+| Prepay balance |
+| Product usage |
+| Usage consumption |
+| Product usage catalog |
+| CDR transactions |
+| Dunning |
+| Fraud management |
+| Cost management |
+| Revenue sharing algorithms |
+| Revenue sharing reports |
+| Revenue sharing models |
+| Service quality management |
+| Wholesale carrier ethernet product ordering |
+| Private optimized binding |
 
 ## Cross-cutting capabilities
 
 These are shared by both planes and are declared once, in this organisation's
 governance record, rather than duplicated into either plane's scope:
 
-| Cross-cutting capability | TM Forum Open API |
-|---|---|
-| Event and notification bus | `TMF688` — Event |
-| Privacy | `TMF644` — Privacy |
-| Policy management | `TMF723` — Policy_Management |
-| Risk management | `TMF696` — Risk_Management |
-| Digital identity | `TMF720` — Digital_Identity |
-| Federated ID | `TMF691` — Federated_ID |
-| Document | `TMF667` — Document |
-| Communication | `TMF681` — Communication |
-| AI management | `TMF915` — AI_Management |
-| Intent | `TMF921` — Intent |
-| Partner management | `TMF668` — Partnership |
-| Entity catalog | `TMF662` — Entity_Catalog |
+| Cross-cutting capability |
+|---|
+| Event and notification bus |
+| Privacy |
+| Policy management |
+| Risk management |
+| Digital identity |
+| Federated ID |
+| Document |
+| Communication |
+| AI management |
+| Intent |
+| Partner management |
+| Entity catalog |
 
 ## Relationship to the sibling plane
 
@@ -87,25 +87,25 @@ BSS owns the *commercial* transaction: what is sold, to whom, at what price, and
 
 The two repositories are siblings. Neither is a parent of the other, and neither
 depends on the other's repository layout — the contract between them is the
-TM Forum Open API surface, not a shared codebase.
+interface contract defined in
+[`NG-BOSS/specification`](https://github.com/NG-BOSS/specification), not a
+shared codebase.
 
-## Standards reference
+## Standards position
 
-The API identifiers in the scope tables above are the authoritative TM Forum
-Open API identifiers, transcribed from the published inventory in
-[`tmforum-rand/OAS_Open_API_And_Data_Model`](https://github.com/tmforum-rand/OAS_Open_API_And_Data_Model)
-(read 2026-11-21).
-
-**This repository does not carry TM Forum specification content.** API schemas,
-examples and conformance test kits remain upstream under their own licence and
-are referenced, not reproduced. What belongs here is the implementation, the
-configuration, and the evidence that this organisation's build conforms.
+This organisation grounds its next-generation BSS/OSS expectations in its own
+specification, [`NG-BOSS/specification`](https://github.com/NG-BOSS/specification).
+It does not reference, transcribe or vendor any legacy industry-forum API
+catalogue, schema, example payload or conformance kit. References to other
+standards bodies (3GPP, ITU, ETSI, IETF, MEF, GSMA, O-RAN, ISO) are acceptable
+as evidence. What belongs here is the implementation, the configuration, and
+the evidence that this organisation's build conforms to its own specification.
 
 ## Repository layout
 
 ```
 .
-├── README.md          — this file: scope, boundary, standards reference
+├── README.md          — this file: scope, boundary, standards position
 ├── CONTRIBUTING.md    — how to propose a change here
 ├── LICENSE            — Apache License 2.0
 ├── .gitignore
