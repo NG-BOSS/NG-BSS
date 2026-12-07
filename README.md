@@ -1,4 +1,4 @@
-# NG-BOSS/bss
+# NG-BOSS: BSS
 
 > The commercial plane of the NextGen BSS&OSS organisation.
 
