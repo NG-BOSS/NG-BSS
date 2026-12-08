@@ -1,4 +1,4 @@
-# NG-BSS — New Generation Business Support
+# New Generation Business Support Systems (NewGen BSS / NG-BSS)
 
 > Researching and defining the next generation of telecommunications business and commercial operating software.
 
